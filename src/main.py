@@ -20,8 +20,9 @@ def main():
 
     while True:
         choice = display_menu()
-        print("Goodbye!")
+        
         if choice == "4":
+            print("Goodbye!")
             break
         
 
